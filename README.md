@@ -148,7 +148,7 @@ You don't have to write StemJSON by hand. Pick a route:
 - **On iPhone or iPad.** [StemStudio AI](https://stemjson.com/stemstudio/) ([App Store](https://apps.apple.com/app/id6758396701)) writes a module from a plain-language description, previews it, and exports a `.stem` file.
 - **Ready-made modules.** Browse the [StemJSON catalog](https://stemjson.com/catalog).
 
-Load the resulting module the same way as in Quick Start, with `runtime.validate(bytes)`. The same module also runs on the [iOS runtime](https://github.com/vkrychun/stem-runtime-swift).
+Load the resulting module the same way as in Quick Start, with `runtime.validate(bytes)`. The same module also runs on the [iOS runtime](https://github.com/vkrychun/stem-runtime-swift) and, in the browser, on the [web runtime](https://github.com/vkrychun/stem-runtime-web).
 
 ---
 
